@@ -6,9 +6,9 @@ RAW_DATAGRIP_SETTINGS_URL="https://raw.githubusercontent.com/chubbyhippo/datagri
 
 # config paths
 for config_path in \
-  "$HOME"/.config/JetBrains/WebStorm* \
-  "$HOME"/Library/Application\ Support/JetBrains/WebStorm* \
-  "$HOME"/AppData/Roaming/JetBrains/WebStorm*; do
+  "$HOME"/.config/JetBrains/DataGrip* \
+  "$HOME"/Library/Application\ Support/JetBrains/DataGrip* \
+  "$HOME"/AppData/Roaming/JetBrains/DataGrip*; do
   if [ -d "$config_path" ]; then
     echo "$config_path"
     # install code styles
